@@ -12,7 +12,7 @@ Write your description here
 
 ## class User
 
-Contains the information such as ID, name, password, role, and whether they are suspended or not.
+Contains user information such as ID, name, password, role, and whether they are suspended or not.
 
 ### Fields
 - **private final int userID** 
