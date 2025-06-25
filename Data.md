@@ -5,6 +5,8 @@ Write your description here
 ### Fields
 
 ## class Order
+The `Order` class handles book purchases by storing transaction details like the buyer, list of books, order ID, and total price. It confirms purchases and keeps a record of each completed order.
+
 
 ### Fields
 * `int orderID`
