@@ -6,9 +6,21 @@ Write your description here
 
 ## class Order
 
-Write your description here
-
 ### Fields
+* `int orderID`
+
+A unique identifier is automatically assigned to each other
+* `User buyer`
+
+The user who made the purchase
+
+* `List<Book> books`
+
+A list of books included in this order
+
+* `double totalPrice`
+
+The total cost of all books in the order
 
 ## class User
 
