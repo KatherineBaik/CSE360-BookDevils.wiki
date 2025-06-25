@@ -26,11 +26,11 @@ Returns the full list of books currently listed by the seller
 ## class SellerPage
 
 ### Fields
-* `BookListingManger bookListingManager`
+* * `BookListingManger bookListingManager`
 
 A reference to the seller's listing manager object
 
 ### Methods
-* `listBook(Book book)`
+* * `listBook(Book book)`
 
 Adds a new book to the listings by calling `createListing()` in `BookListingManager`
