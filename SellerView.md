@@ -14,7 +14,7 @@ Removes a book from the seller's listing if it exists
 Searches for a book in the listing by its title and returns it if found
 * * `editListing(String oldTitle, Book updatedBook)`
 Replaces an existing listing (found by title) with an updated book object
-* * 'getAllListings()'
+* * `getAllListings()`
 Returns the full list of books currently listed by the seller
 
 ## class SellerPage
