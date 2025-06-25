@@ -23,7 +23,7 @@ A list of books included in this order
 The total cost of all books in the order
 
 ### Methods
-* `Order(User buyer, List<Book> books)
+* `Order(User buyer, List<Book> books)`
 
 Constructor that creates a new order, assigns it an order ID, and calculates the total price
 
