@@ -1,6 +1,6 @@
 Welcome to the CSE360-BookDevils wiki!
 
-### Pages:
+### Packages:
 
 [Data](https://github.com/KatherineBaik/CSE360-BookDevils/wiki/Data)
 
