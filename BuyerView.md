@@ -1,25 +1,25 @@
-## class Cart
+## `class Cart`
 
 ### Fields
 
 ### Methods
 
 
-## class CheckoutHandler
+## `class CheckoutHandler`
 
 ### Fields
 
 ### Methods
 
 
-## class FilterEngine
+## `class FilterEngine`
 
 ### Fields
 
 ### Methods
 
 
-## class BuyerPage
+## `class BuyerPage`
 
 ### Fields
 
